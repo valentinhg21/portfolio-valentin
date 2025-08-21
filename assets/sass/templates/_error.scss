@@ -1,0 +1,12 @@
+.error-page{
+    min-height: 100vh;
+    background: $black;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    p,h1{
+        color: $white;
+    }
+}

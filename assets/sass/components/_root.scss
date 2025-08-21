@@ -1,0 +1,225 @@
+@import "./components/fonts";
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: $Boldonse;
+  color: $white;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body{
+  // background-color: $dark;
+  
+}
+
+h1,h2,h4,h5,h6{
+  color: $dark;
+}
+
+h1 {
+
+  font-size: 50px;
+  line-height: 160%;
+  margin-bottom: 20px;
+  font-weight: 700;
+
+  @include media(sm) {
+    // font-size: 35px;
+    font-size: 40px;
+  }
+  @include media(xs) {
+    // font-size: 20px;
+    font-size: 30px;
+    
+  }
+}
+
+h2 {
+    font-size: 40px;
+    font-weight: 600;
+    @include media(sm){
+      font-size: 30px;
+    }
+    @include media(xs){
+      font-size: 24px;
+    }
+}
+
+
+
+p {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 140%;
+  font-family: $Open;
+  margin-bottom: 20px;
+  @include media(sm){
+    font-size: 18px;
+  }
+  @include media(xs){
+    font-size: 1rem;
+  }
+}
+
+a {
+  text-decoration: none;
+  font-family: $Open;
+}
+
+img,
+picture {
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+
+.theme.customize-support {
+  header {
+    top: 32px;
+    .button-menu-right{
+      top: 3rem !important;
+      @include media(md){
+  
+          top: 2.5rem !important;
+      
+      }
+      @include media(xs){
+        top: 3rem !important;
+      }
+    }
+    
+  }
+  .menu__container {
+    top: 32px;
+  }
+  @include media(md) {
+    .content-page-default {
+      padding-top: 0;
+    }
+    .menu-links-container {
+      top: 32px;
+    }
+
+  }
+  @include media-custom(782px) {
+    header {
+      top: 46px;
+    }
+  }
+  @include media(md){
+    header.scrolling {
+      .menu-links-container {
+        top: 0;
+      }
+    }
+  }
+  @include media(xs){
+    header.scrolling{
+      top: 0;
+      .menu-links-container{
+        top: 0;
+      }
+    }
+  }
+
+}
+
+.theme {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+}
+
+
+
+.hidden {
+  overflow: hidden;
+}
+
+
+
+
+
+
+
+.scroll-margin{
+  scroll-margin-block: 93px;
+  @include media(xs){
+    scroll-margin-block: 30px;
+  }
+}
+
+
+
+
+
+
+.title-block{
+    margin-bottom: 60px;
+    @include media(sm){
+      margin-bottom: 40px;
+    }
+    &.two-columns{
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      align-items: center;
+      gap: 40px;
+      @include media(sm){
+        grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+      }
+    }
+    .title{
+
+    }
+    .texto{
+      p{
+        color: $dark;
+      }
+    }
+}
+
+h2#swal2-title,
+div#swal2-html-container{
+  font-family: $Open;
+}
+
+button.swal2-confirm.swal2-styled{
+  background: $black;
+}
+
+.whatsapp-fixed{
+  background: #25D366;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  position: fixed;
+  bottom: 2em;
+  right: 2em;
+  i{
+    font-size:3em;
+  }
+  box-shadow: 0px 10px 15px -3px rgba(0,0,0,0.1);
+  @include media(md){
+    width: 60px;
+    height: 60px;
+    bottom: 3em;
+    right: 1em;
+    i{
+      font-size: 2.5em;
+    }
+  }
+
+  z-index: 99999;
+}
+
+section{
+
+  scroll-margin-top: 80px;
+}

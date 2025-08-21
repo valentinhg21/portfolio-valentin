@@ -1,0 +1,59 @@
+.block-servicios{
+    @import '../components/media.scss';
+    @import '../components/colors.scss';
+    @import '../variables/variables.scss';
+    @import "../components/fonts";
+    padding: 4rem 0;
+    background: $gray;
+    @include media(sm){
+        padding: 2rem 0;
+    }
+    .texto{
+        p:last-child{
+            margin-bottom: 0;
+        }
+    }
+    .row{
+        .card{
+            border: 1px solid #c1c1c1bf;
+            border-radius: 16px;
+            padding: 20px 40px;
+            height: 100%;
+            @include media(md){
+                padding: 20px;
+            }
+            .content{
+                display: flex;
+                flex-direction: column;
+                span{
+                    font-size: 40px;
+                    color: $dark;
+                    margin-bottom: 40px;
+                    @include media(sm){
+                        font-size: 24px;
+                        margin-bottom: 20px;
+                    }
+                }
+                h3{
+                    font-size: 20px;
+                    color: $dark;
+                    font-family: $Open;
+                    font-weight: 900;
+                    margin-bottom: 20px;
+                    line-height: 1.1;
+                    @include media(sm){
+                        font-size: 18px;
+                    }
+                }
+                p{
+                    color: $dark;
+                    font-size: 14px;
+                    &:last-child{
+                        margin-bottom: 0;
+                    }
+                }
+            }
+
+        }
+    }
+}

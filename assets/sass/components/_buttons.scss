@@ -1,0 +1,76 @@
+.button__container{
+    display: flex;
+    width: auto;
+    .btn{
+
+        min-width: 200px;
+        padding: .9rem 1.5rem;
+        font-size: 1rem;
+        font-weight: 800;
+        outline: none;
+        background: transparent;
+        border: 1px solid transparent;
+        text-transform: uppercase;
+        border-radius: 50px;
+        transition: $slow;
+        letter-spacing: 1px;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        &:hover{
+ 
+        }
+        @include media(sm){
+            font-size: 14px;
+        }
+    }
+    &.lg{
+        
+    }
+    .icon{
+        i{
+            margin-right: .5rem;
+        }
+    }
+
+    .yellow{
+        background: $green;
+        background: linear-gradient(251deg, rgb(39, 252, 163) 0%, rgba(74,230,166,1) 35%);
+        color: $dark;
+        i{
+            color: $dark;
+        }
+        &:hover{
+            transform: translateY(-10px);
+        }
+    }
+    .white{
+        background: $white;
+        color: $dark;
+        i{
+            color: $dark;
+        }
+        &:hover{
+            transform: translateY(-10px);
+        }
+    }
+    .white-transparent{
+        background: transparent;
+        border: 1px solid $white;
+        &:hover{
+            background: $white;
+            color: $dark;
+        }
+    }
+
+    .black-transparent{
+        background: transparent;
+        color: $dark;
+        border: 1px solid $dark;
+        &:hover{
+            background: $dark;
+            color: $white;
+        }
+    }
+}

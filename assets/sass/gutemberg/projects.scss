@@ -1,0 +1,147 @@
+.block-projects{
+  
+    @import '../components/media.scss';
+    @import '../components/fonts.scss';
+    @import '../components/colors.scss';
+    @import '../variables/variables.scss';
+    background: $gray;
+    padding: 4rem 0;
+    @include media(sm){
+        padding: 2rem 0 0 0;
+    }
+    .title-block {
+
+        .texto{
+            p:last-child{
+                margin-bottom: 0;
+            }
+        }
+        @include media(sm){
+            margin-bottom: 20px;
+        }
+    }
+    .swiper-projects{
+        .swiper-wrapper{
+            padding-top: 4rem;
+            padding-bottom: 4rem;
+            @include media(sm){
+                padding-top: 2rem;
+                padding-bottom: 2rem;
+            }
+        }
+        .swiper-slide {
+            width: auto;
+          }
+        .swiper-slide{
+            .card{
+                background: $white;
+                width: 100%;
+                height: 100%;
+                display: flex;
+                flex-direction: column;
+                padding: 60px 30px 30px 30px;
+                border-radius: 20px;
+                position: relative;
+                .content{
+                    display: flex;
+                    flex-direction: column;
+                    .content-head{
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        text-align: center;
+                        position: absolute;
+                        top: -40px;
+                        left: 50%;
+                        transform: translateX(-50%);
+                        width: 80px;
+                        height: 80px;
+                        background: $gray;
+                        border-radius: 50%;
+                        @include media(sm){
+                            width: 70px;
+                            height: 70px;
+                        }
+                        .number{
+                            background: $white;
+                            color: $dark;
+                            border-radius: 50%;
+                            width: 60px;
+                            height: 60px;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            @include media(sm){
+                                width: 50px;
+                                height: 50px;
+                            }
+                        }
+                    }
+                    .content-title{
+
+                        text-align: center;
+                        display: flex;
+                        flex-direction: column;
+                        h3{
+                            font-family: $Open;
+                            font-size: 24px;
+                            font-weight: 800;
+                            @include media(sm){
+                                font-size: 20px;
+                            }
+                        }
+                        h3,p{
+                            color: $dark;
+                        }
+                        p{
+                            font-size: 16px;
+                            margin-top: 5px;
+                            font-weight: 500;
+                        }
+                    }
+                    .content-image{
+                        height: 450px;
+                        overflow: hidden;
+                        border-radius: 20px;
+                        @include media(sm){
+                            height: 300px;
+                        }
+                        picture,img{
+                            border-radius: 20px;
+                            object-fit: cover;
+                            transition: $slow;
+                        }
+                    }
+                }
+                &:hover{
+                    picture,img{
+                        transform: scale(1.1);
+                    }
+                }
+
+            }
+
+            &:nth-child(even){
+                .card{
+
+                    padding: 30px 30px 40px 30px;
+                    .content{
+                        .content-head{
+                            top: initial !important;
+                            bottom: -40px !important;
+                        }
+                        .content-title{
+                            margin-top: 20px;
+                            order: 3 !important;
+                        }
+                        .content-image{
+                            order: 2 !important;
+                        }
+                    }
+                }
+               
+            }
+        }
+
+    }
+}

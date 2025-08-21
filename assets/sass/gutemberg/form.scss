@@ -1,0 +1,123 @@
+.block-form{
+    @import '../components/media.scss';
+    @import '../components/fonts.scss';
+    @import '../components/colors.scss';
+    @import '../variables/variables.scss';
+    padding: 4rem 0;
+    @include media(sm){
+        padding: 2rem 0;
+    }
+    background: $gray;
+    form{
+        .field-container{
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 2rem;
+            label{
+                font-size: 14px;
+                color: $dark;
+                margin-bottom: 5px;
+                font-family: $Open;
+                font-weight: 600;
+                .required-error{
+                    font-size: 14px;
+                    color: rgb(182, 6, 6);
+                    font-family: $Open;
+                    margin-left: 5px;
+                }
+            }
+            input{
+                height: 30px;
+                padding: 1rem;
+                outline: none;
+                border: 0;
+                border-bottom: 1px solid $dark;
+                background: transparent;
+                font-family: $Open;
+                color: $dark;
+                font-size: 14px;
+                padding-left: 0;
+            }
+            textarea{
+                height: 90px;
+                padding: 1rem;
+                padding-left: 0;
+                outline: none;
+                border: 0;
+                border-bottom: 1px solid $dark;
+                background: transparent;
+                font-family: $Open;
+                color: $dark;
+                font-size: 14px;
+                resize: none;
+            }
+            .field-textarea{
+                display: flex;
+                flex-direction: column;
+            }
+
+        }
+        .button__container{
+            button{
+                width: 100%;
+                height: 55px;
+                border: 1px solid $black;
+                background: $black;
+                color: $white;
+                font-size: 1rem;
+                border-radius: 50px;
+                transition: $fast;
+                text-transform: uppercase;
+                &:hover{
+                    color: $black;
+                    background: transparent;
+                }
+                cursor: pointer;
+            }
+        }
+    }
+    .title-block{
+        margin-bottom: 20px !important;
+    }
+    .image{
+        display: flex;
+        border-radius: 20px;
+        position: relative;
+        top: -4rem;
+        left: 2rem;
+        height: 650px;
+        @include media(md){
+            height: auto;
+        }
+        picture,img{
+            border-radius: 20px;
+            object-fit: cover;
+        }
+        @include media(lg){
+            left: 1rem;
+        }
+        @include media(md){
+            display: none;
+            top: 0;
+            left: 0;
+            height: 350px;
+        }
+    }
+    .content{
+
+        p{
+            color: $dark;
+        }
+        .contact{
+            display: flex;
+            gap: 20px;
+            color: $dark;
+            a{
+                color: $dark;
+                i{
+                    color: $dark;
+                }
+            }
+        }
+    }
+}
